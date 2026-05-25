@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Post | BeeTees Academy of Commerce</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="styles.css?v=1.7">
+    <style>
+        .blog-detail-section {
+            padding-top: calc(var(--nav-height) + 4rem);
+            padding-bottom: 4rem;
+            min-height: 70vh;
+        }
+        .blog-detail-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: var(--bg-white);
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+            overflow: hidden;
+        }
+        .blog-detail-header {
+            padding: 3rem 3rem 1.5rem;
+            text-align: center;
+        }
+        .blog-category {
+            display: inline-block;
+            background-color: rgba(220, 169, 56, 0.1);
+            color: var(--accent);
+            padding: 0.4rem 1rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .blog-detail-header h1 {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+        .blog-meta {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+        }
+        .blog-detail-img {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            display: block;
+        }
+        .blog-detail-body {
+            padding: 3rem;
+            color: var(--text-dark);
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+        .blog-detail-body p {
+            margin-bottom: 1.5rem;
+        }
+        .blog-detail-body h2, .blog-detail-body h3, .blog-detail-body h4 {
+            color: var(--primary);
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+        }
+        .blog-detail-body ul, .blog-detail-body ol {
+            margin-bottom: 1.5rem;
+            padding-left: 2rem;
+        }
+        .blog-detail-body li {
+            margin-bottom: 0.5rem;
+        }
+        .blog-detail-body blockquote {
+            border-left: 4px solid var(--accent);
+            padding-left: 1.5rem;
+            font-style: italic;
+            color: var(--text-muted);
+            margin-bottom: 1.5rem;
+            background-color: rgba(0,0,0,0.02);
+            padding: 1.5rem;
+            border-radius: 0 8px 8px 0;
+        }
+        
+        @media (max-width: 768px) {
+            .blog-detail-header {
+                padding: 2rem 1.5rem 1rem;
+            }
+            .blog-detail-header h1 {
+                font-size: 1.8rem;
+            }
+            .blog-detail-img {
+                height: 250px;
+            }
+            .blog-detail-body {
+                padding: 1.5rem;
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body class="bg-light">
+    <!-- Navbar -->
+    <header class="navbar scrolled" id="navbar" style="background-color: var(--primary);">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="assets/images/logo.png" alt="BeeTees Academy Logo" class="logo-img">
+            </a>
+            <div class="nav-links" id="nav-links">
+                <a href="index.html#home" style="color: var(--bg-white);">Home</a>
+                <a href="index.html#courses" style="color: var(--bg-white);">Courses</a>
+                <a href="blog.html" style="color: var(--accent);">Blog</a>
+                <a href="index.html#gallery" style="color: var(--bg-white);">Gallery</a>
+                <a href="index.html#apply" style="color: var(--bg-white);">Scholarship</a>
+                <a href="index.html#about" style="color: var(--bg-white);">About Us</a>
+                <a href="index.html#contact" style="color: var(--bg-white);">Contact Us</a>
+                <a href="index.html#apply" class="btn btn-primary nav-btn">Apply Now</a>
+            </div>
+            <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle menu" style="color: var(--bg-white);">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <section class="blog-detail-section">
+        <div class="container">
+            <a href="blog.html" class="btn btn-outline-primary mb-4" style="border-radius: 50px; padding: 0.5rem 1.2rem;"><i class="fas fa-arrow-left"></i> Back to Blog</a>
+            
+            <div class="blog-detail-container" id="blog-detail-content">
+                <!-- Populated by JS -->
+                <div style="text-align: center; padding: 5rem;">
+                    <i class="fas fa-spinner fa-spin fa-3x" style="color: var(--primary); margin-bottom: 1rem;"></i>
+                    <p>Loading post...</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <div class="footer-logo">
+                    <img src="assets/images/logo.png" alt="BeeTees Academy Logo" class="logo-img">
+                </div>
+                <p>South India's Top Rated Commerce Professional Institute nurturing the next generation of financial experts.</p>
+                <div class="social-links mt-3">
+                    <a href="https://www.instagram.com/beetees.academy" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.youtube.com/@BeeTeesAcademy" target="_blank"><i class="fab fa-youtube"></i></a>
+                    <a href="https://wa.me/918075734949" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html#about">About Us</a></li>
+                    <li><a href="index.html#courses">Courses</a></li>
+                    <li><a href="index.html#specialities">Why Choose Us</a></li>
+                    <li><a href="index.html#gallery">Gallery</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="index.html#apply">Admissions</a></li>
+                    <li><a href="index.html#scholarship">Scholarships</a></li>
+                    <li><a href="index.html#contact">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container text-center">
+                <p>&copy; 2026 BeeTees Academy of Commerce. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js?v=1.7"></script>
+</body>
+</html>
